@@ -1,17 +1,17 @@
-# Suggestions from run gh-47974901523
+# Suggestions from run gh-48729296976
 
 ```text
 SUGGESTED VENDORS - confirm before adding (never added automatically)
   Qualifies when: 3+ High-confidence new listings, 2+ different items, 2+ runs, best price within 5% of the verified price; vendor on neither vendor list.
   * Newegg.com  [marketplace seller; seen as Newegg.com - Hooray Store, Newegg.com - Riveira Store, Newegg.com - Third Reality's Marketplace]
-      stats : 25 High-confidence listings across 2 item(s) in 23 run(s); best $19.99 (0.84x the verified price, avg 1.02x); 0 verified on the merchant's own page
+      stats : 26 High-confidence listings across 2 item(s) in 24 run(s); best $19.99 (0.84x the verified price, avg 1.02x); 0 verified on the merchant's own page
       sheet : Primary Vendor List -> Vendor = Newegg.com | isDirectToConsumer = 0 | Domain = newegg.com   (vendor name)
   * Ameridroid
       stats : 4 High-confidence listings across 2 item(s) in 4 run(s); best $12.95 (0.95x the verified price, avg 1.15x); 0 verified on the merchant's own page
       sheet : Primary Vendor List -> Vendor = Ameridroid | isDirectToConsumer = 0 | Domain = ameridroid.com   (guess - confirm)
   Watching (not yet qualified):
   * 3reality
-      stats : 14 High-confidence listings across 1 item(s) in 14 run(s); best $9.87 (0.75x the verified price, avg 0.95x); 0 verified on the merchant's own page
+      stats : 15 High-confidence listings across 1 item(s) in 15 run(s); best $9.87 (0.75x the verified price, avg 0.93x); 0 verified on the merchant's own page
       needs : 2+ different items   (domain would be 3reality.com, guess - confirm)
   * everythingsmart.io
       stats : 10 High-confidence listings across 1 item(s) in 10 run(s); best $63.00 (1.00x the verified price, avg 1.00x); 10 verified on the merchant's own page
@@ -25,9 +25,9 @@ SUGGESTED VENDORS - confirm before adding (never added automatically)
   * industrial automation parts
       stats : 3 High-confidence listings across 1 item(s) in 3 run(s); best $21.52 (0.86x the verified price, avg 1.01x); 0 verified on the merchant's own page
       needs : 2+ different items   (domain would be industrialautomationparts.com, guess - confirm)
-  * Walmart  [marketplace seller; seen as Walmart - Third Reality Inc]
-      stats : 3 High-confidence listings across 1 item(s) in 3 run(s); best $17.99 (1.20x the verified price, avg 1.29x); 0 verified on the merchant's own page
-      needs : 2+ different items; best price within 5% of the verified price   (domain would be walmart.com, guess - confirm)
+  * Overseas Electronics
+      stats : 3 High-confidence listings across 1 item(s) in 3 run(s); best $999.99 (n/a the verified price, avg n/a); 0 verified on the merchant's own page
+      needs : 2+ different items   (domain would be overseaselectronics.com, guess - confirm)
 
 MASTER SHEET SUGGESTIONS
   [2] Sonos Ray Soundbar
@@ -36,49 +36,8 @@ MASTER SHEET SUGGESTIONS
       - Product name word(s) 'uhd' appear in none of the 2 verified page title(s) - they can hold a page at Medium; consider dropping them from the name
   [6] Govee COB LED Strip Lights 2 Pro 16.4ft
       - verified pages also report model code(s) H1AA2 (not in your MPN/Model cell)
-  [12] Geometric Plant Poster living room 28x40
-      - no GTIN or MPN known yet - add either so pages are matched by identifier, not by title
-  [13] 28x40” Walnut stain - Poster Frame
-      - Product URL at arttoframe.com failed (identity_mismatch) - check the link still shows this exact product
-      - no GTIN or MPN known yet - add either so pages are matched by identifier, not by title
-  [14] Teak Mid Century Modern Wall Pocket Set of 5
-      - no GTIN or MPN known yet - add either so pages are matched by identifier, not by title
-  [15] 17 " H Faux Pampas Grass
-      - no GTIN or MPN known yet - add either so pages are matched by identifier, not by title
-  [16] Farmhouse Full Length Mirror with Stand 22x65 Inch, Wooden Frame Floor Mirror
-      - Product URL at amazon.com failed (identity_mismatch) - check the link still shows this exact product
-      - no GTIN or MPN known yet - add either so pages are matched by identifier, not by title
-  [17] Vertical Bonsai Moss Wall Art
-      - no GTIN or MPN known yet - add either so pages are matched by identifier, not by title
-  [18] kasa ks225 light switch dimmers
-      - Product name word(s) 'light' appear in none of the 1 verified page title(s) - they can hold a page at Medium; consider dropping them from the name
-  [19] THIRDREALITY Motion Sensor
-      - MPN/Model is blank - verified pages report P1WMSA1
-      - Brand is blank - verified pages report 'ThirdReality'
-  [20] Everything Presence One
-      - GTIN/UPC is blank - verified pages report 5061109960010
-      - MPN/Model is blank - verified pages report EP1-FULL-01
-      - Brand is blank - verified pages report 'Everything Smart Technology'
-  [21] Smart LV Wall Mount for Tablets
-      - Product URL at mount.modoco.io failed (parser_failure) - check the link still shows this exact product
-      - no GTIN or MPN known yet - add either so pages are matched by identifier, not by title
-  [22] Heat Wall Art
-      - Product URL at sandgrainstudio.com failed (identity_mismatch) - check the link still shows this exact product
-      - no GTIN or MPN known yet - add either so pages are matched by identifier, not by title
-  [23] The Dark Knight Wall Art
-      - Product name word(s) 'wall', 'art' appear in none of the 12 verified page title(s) - they can hold a page at Medium; consider dropping them from the name
-      - Product URL sandgrainstudio.com is only Medium confidence (Product URL identity unconfirmed (weak name match))
-      - no GTIN or MPN known yet - add either so pages are matched by identifier, not by title
-  [24] Dune Part 2 Wall Art
-      - Product name word(s) 'wall' appear in none of the 12 verified page title(s) - they can hold a page at Medium; consider dropping them from the name
-      - Product URL sandgrainstudio.com is only Medium confidence (Product URL identity unconfirmed (weak name match))
-      - no GTIN or MPN known yet - add either so pages are matched by identifier, not by title
-  [25] 12x18” Walnut stain - Poster Frame
-      - Product URL at arttoframe.com failed (identity_mismatch) - check the link still shows this exact product
-      - no GTIN or MPN known yet - add either so pages are matched by identifier, not by title
-  [3] Kipp Glass Table Lamp - Walnut
-      - Product URL at article.com failed (parser_failure) - check the link still shows this exact product
-  [7] Japandi 3D Printed Reed Diffuser Container – Modern Organic Home Decor (Matte Finish)
+  [9] Costway 47x24 Treadmill May Large
+      - Product URL at wayfair.com failed (identity_mismatch) - check the link still shows this exact product
       - no GTIN or MPN known yet - add either so pages are matched by identifier, not by title
 
 RETAILER SEARCH YIELD (site search / sitemap crawl)
