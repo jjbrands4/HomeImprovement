@@ -1,4 +1,4 @@
-# Suggestions from run gh-53033635030
+# Suggestions from run gh-53197807570
 
 ```text
 SUGGESTED VENDORS - confirm before adding (never added automatically)
@@ -17,7 +17,7 @@ SUGGESTED VENDORS - confirm before adding (never added automatically)
       stats : 14 High-confidence listings across 1 item(s) in 14 run(s); best $61.00 (1.00x the verified price, avg 1.00x); 14 verified on the merchant's own page
       needs : 2+ different items   (domain would be everythingsmart.io, merchant link)
   * Overseas Electronics
-      stats : 9 High-confidence listings across 1 item(s) in 9 run(s); best $999.99 (n/a the verified price, avg n/a); 0 verified on the merchant's own page
+      stats : 10 High-confidence listings across 1 item(s) in 10 run(s); best $999.99 (n/a the verified price, avg n/a); 0 verified on the merchant's own page
       needs : 2+ different items   (domain would be overseaselectronics.com, guess - confirm)
   * B&H Photo-Video-Audio
       stats : 7 High-confidence listings across 1 item(s) in 7 run(s); best $16.33 (0.73x the verified price, avg 0.99x); 0 verified on the merchant's own page
@@ -37,47 +37,6 @@ MASTER SHEET SUGGESTIONS
       - Product URL at samsung.com failed (identity_mismatch) - check the link still shows this exact product
   [6] Govee COB LED Strip Lights 2 Pro 16.4ft
       - verified pages also report model code(s) H1AA2 (not in your MPN/Model cell)
-  [12] Geometric Plant Poster living room 28x40
-      - no GTIN or MPN known yet - add either so pages are matched by identifier, not by title
-  [13] 28x40” Walnut stain - Poster Frame
-      - Product URL at arttoframe.com failed (identity_mismatch) - check the link still shows this exact product
-      - no GTIN or MPN known yet - add either so pages are matched by identifier, not by title
-  [14] Teak Mid Century Modern Wall Pocket Set of 5
-      - no GTIN or MPN known yet - add either so pages are matched by identifier, not by title
-  [15] 17 " H Faux Pampas Grass
-      - no GTIN or MPN known yet - add either so pages are matched by identifier, not by title
-  [16] Farmhouse Full Length Mirror with Stand 22x65 Inch, Wooden Frame Floor Mirror
-      - Product URL at amazon.com failed (identity_mismatch) - check the link still shows this exact product
-      - no GTIN or MPN known yet - add either so pages are matched by identifier, not by title
-  [17] Vertical Bonsai Moss Wall Art
-      - no GTIN or MPN known yet - add either so pages are matched by identifier, not by title
-  [18] kasa ks225 light switch dimmers
-      - Product name word(s) 'light' appear in none of the 1 verified page title(s) - they can hold a page at Medium; consider dropping them from the name
-  [19] THIRDREALITY Motion Sensor
-      - MPN/Model is blank - verified pages report P1WMSA1
-      - Brand is blank - verified pages report 'ThirdReality'
-  [20] Everything Presence One
-      - GTIN/UPC is blank - verified pages report 5061109960010
-      - MPN/Model is blank - verified pages report EP1-FULL-01
-      - Brand is blank - verified pages report 'Everything Smart Technology'
-  [21] Smart LV Wall Mount for Tablets
-      - Product URL at mount.modoco.io failed (parser_failure) - check the link still shows this exact product
-      - no GTIN or MPN known yet - add either so pages are matched by identifier, not by title
-  [22] Heat Wall Art
-      - Product URL at sandgrainstudio.com failed (identity_mismatch) - check the link still shows this exact product
-      - no GTIN or MPN known yet - add either so pages are matched by identifier, not by title
-  [23] The Dark Knight Wall Art
-      - Product name word(s) 'wall', 'art' appear in none of the 12 verified page title(s) - they can hold a page at Medium; consider dropping them from the name
-      - Product URL sandgrainstudio.com is only Medium confidence (Product URL identity unconfirmed (weak name match))
-      - Best Buy shows $19.99 only via Google Shopping - add its product page to Product URLs to verify it
-      - no GTIN or MPN known yet - add either so pages are matched by identifier, not by title
-  [24] Dune Part 2 Wall Art
-      - Product name word(s) 'wall' appear in none of the 12 verified page title(s) - they can hold a page at Medium; consider dropping them from the name
-      - Product URL sandgrainstudio.com is only Medium confidence (Product URL identity unconfirmed (weak name match))
-      - no GTIN or MPN known yet - add either so pages are matched by identifier, not by title
-  [25] 12x18” Walnut stain - Poster Frame
-      - Product URL at arttoframe.com failed (identity_mismatch) - check the link still shows this exact product
-      - no GTIN or MPN known yet - add either so pages are matched by identifier, not by title
 
 RETAILER SEARCH YIELD (site search / sitemap crawl)
   dell.com                 attempts  10 | found   0 | blocked   1 | SKIPPED - no yield: 0 listings in 10 attempts across 8 items (1 blocked); skipped until ~2027-01-13 (Google Shopping still covers it)
